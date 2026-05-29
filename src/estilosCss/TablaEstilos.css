@@ -1,0 +1,47 @@
+/* Contenedor que junta la tarjeta y la tabla */
+.contenedor-principal {
+    display: flex;
+    /* Alinea los hijos en fila */
+    border: 1px solid #777;
+    margin: 20px;
+    background-color: #82c8e5;
+    /* Color crema de fondo */
+    min-height: 300px;
+}
+
+/* La parte izquierda (Tarjeta de usuario) */
+.cardUsuario {
+    flex: 1;
+    /* Toma la mitad del espacio */
+    padding: 20px;
+    border-right: 1px solid #777;
+    /* La línea divisoria vertical */
+}
+
+/* La parte derecha (Tabla) */
+.seccion-tabla {
+    flex: 2;
+    /* Toma más espacio para la tabla */
+    padding: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #777;
+    padding: 8px;
+    text-align: left;
+    font-family: sans-serif;
+}
+
+/* Estilo para los textos con sombra como en la imagen */
+p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
